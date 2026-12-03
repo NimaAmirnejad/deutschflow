@@ -135,26 +135,6 @@ deutschflow/
 └── LICENSE
 ```
 
----
-
-## Using this in a CV or interview
-
-Concrete demonstration script (2 minutes):
-
-1. Open **CEFR Check** and complete the self-assessment → level is stored.
-2. Open **Real-World Practice → Café** and play a dialogue line (listening).
-3. Reveal hint 1, then intentionally write a slightly wrong sentence → show the
-   *you meant / you said* gap note (Swain) and the encouraging hint-first feedback
-   (Krashen + Vygotsky).
-4. Repeat the same line in the **Speak** tab with the microphone (output).
-5. Open **Vocabulary & Grammar**, rate a flashcard, then **Progress** and download the
-   certificate.
-
-Talking point: *"I designed the feedback loop from the theories outward — every
-interaction element maps to a named construct, and the implementation stays free and
-self-hostable by design."*
-
----
 
 ## Limitations & roadmap
 
